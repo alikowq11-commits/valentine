@@ -1,0 +1,64 @@
+body {
+  background: linear-gradient(#ffe6f0, #ffd6e8);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.image {
+  width: 200px;
+}
+
+.buttons {
+  margin-top: 30px;
+  position: relative;
+  height: 80px;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+#yesBtn {
+  background: #ff4d88;
+  color: white;
+      position: absolute;
+  left: 10%;
+  transition: transform 0.2s ease;
+}
+
+#noBtn {
+  background: #eee;
+   position: absolute;
+  left: 60%;
+  transition: left 0.12s ease-out;
+}
+
+.video-container {
+  text-align: center;
+}
+
+.gif {
+  width: 350px;
+  margin-top: 20px;
+  border-radius: 20px;
+}
+
+.hidden {
+  display: none;
+}
